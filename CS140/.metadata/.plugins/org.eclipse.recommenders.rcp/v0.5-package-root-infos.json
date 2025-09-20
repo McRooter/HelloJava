@@ -1,0 +1,223 @@
+[
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "862c4054dc2b1e0c19662f20941fdadf274fb3bc",
+    "jarFileModificationDate": "2025-09-01T05:05:39.359-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\jaccess.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "79825f2471510fe4a027985826a364481fd803f3",
+    "jarFileModificationDate": "2025-09-01T05:05:40.954-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\sunpkcs11.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "d016ad88fe6eb426ed5ffc532572f4af2e950797",
+    "jarFileModificationDate": "2025-09-01T05:05:40.837-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\sunmscapi.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "afd1d74f6a0df49bfbc082f06f6e1dc9f9314ba7",
+    "jarFileModificationDate": "2025-09-01T05:05:39.962-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\nashorn.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "84e2660fa489fb2b15f7d25837e7955731e61c21",
+    "jarFileModificationDate": "2025-09-01T05:05:38.348-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\cldrdata.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "1570b7843851ab93a52c86f1064437820271a633",
+    "jarFileModificationDate": "2025-09-01T05:05:40.738-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\sunjce_provider.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "7c2c715a92566c9cabe007a25c9a33696b2bfdd1",
+    "jarFileModificationDate": "2025-09-01T05:05:39.670-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\localedata.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "fbb31a5f473a38a80036e4f727bfefc4508562ee",
+    "jarFileModificationDate": "2025-09-01T05:05:35.768-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\rt.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "168d1759b0589ad49e323be369e628876a80eae8",
+    "jarFileModificationDate": "2025-09-01T05:05:31.546-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\jsse.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "d3fd04d91e480b0782896bbf5f2208855378486d",
+    "jarFileModificationDate": "2025-09-01T05:05:38.625-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\dnsns.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "23b809782e977ef93aacd659451bdf60c077e69a",
+    "jarFileModificationDate": "2025-09-01T05:05:32.529-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\resources.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "5d54e28792af5353af579c08b52bd5bf1760f9dd",
+    "jarFileModificationDate": "2025-09-01T05:05:38.082-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\access-bridge-64.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "851618df6338d92e9183eaee7dceedd74cd4c009",
+    "jarFileModificationDate": "2025-09-01T05:05:40.637-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\sunec.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "2b2b8703378c8b613a62428f66fc406e0076eab9",
+    "jarFileModificationDate": "2025-09-01T05:05:41.052-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\ext\\zipfs.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "bfdfb760f5224fa561f458909a0920b6ed238acf",
+    "jarFileModificationDate": "2025-09-01T05:05:30.218-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\charsets.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "db76fc86d011e76f9be15a80baf3f4a4d57771fc",
+    "jarFileModificationDate": "2025-09-01T05:05:31.274-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\jce.jar",
+    "javaRuntime": true
+  },
+  {
+    "symbolicName": "jre",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "micro": 0,
+      "qualifier": ""
+    },
+    "jarFileFingerprint": "ff1b8049c3bfbe394df9cccaa1855c361a625b73",
+    "jarFileModificationDate": "2025-09-01T05:05:31.401-07:00",
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\jfr.jar",
+    "javaRuntime": true
+  }
+]

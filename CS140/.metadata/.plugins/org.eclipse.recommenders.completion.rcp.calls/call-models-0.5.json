@@ -1,0 +1,7 @@
+{
+  "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\rt.jar": {
+    "location": "C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\rt.jar",
+    "status": "UNRESOLVED",
+    "error": "No call model found for \u0027C:\\JavaTools\\jdk1.8.0_451\\jre\\lib\\rt.jar\u0027. Neither fingerprint \u0027fbb31a5f473a38a80036e4f727bfefc4508562ee\u0027 nor symbolic name \u0027jre\u0027 are known."
+  }
+}
